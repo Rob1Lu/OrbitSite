@@ -113,6 +113,8 @@ async function build() {
     }
   }
 
+  fs.cpSync(path.join(__dirname, 'confidentialite'), path.join(DIST_DIR, 'confidentialite'), { recursive: true });
+
   const cname = path.join(__dirname, 'CNAME');
   if (fs.existsSync(cname)) fs.copyFileSync(cname, path.join(DIST_DIR, 'CNAME'));
 

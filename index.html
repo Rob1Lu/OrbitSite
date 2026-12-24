@@ -210,7 +210,7 @@ const CONTENT = {
         { t: 'Contact', l: [{ label: 'roblusson40@gmail.com', href: 'mailto:roblusson40@gmail.com' }, { label: '+33 6 84 58 15 59', href: 'tel:+33684581559' }, { label: 'Lyon, France', href: '#' }] },
       ],
       legal: '© 2026 Orbit Dev Studio. Tous droits réservés.',
-      links: 'Mentions légales · Confidentialité · CGU',
+      privacy: 'Confidentialité',
     },
   },
   en: {
@@ -307,7 +307,7 @@ const CONTENT = {
         { t: 'Contact', l: [{ label: 'roblusson40@gmail.com', href: 'mailto:roblusson40@gmail.com' }, { label: '+33 6 84 58 15 59', href: 'tel:+33684581559' }, { label: 'Lyon, France', href: '#' }] },
       ],
       legal: '© 2026 Orbit Dev Studio. All rights reserved.',
-      links: 'Legal · Privacy · Terms',
+      privacy: 'Privacy',
     },
   },
 };
@@ -851,7 +851,7 @@ function SiteFooter() {
         )}
       </div>
       <div style={{ paddingTop: 32, borderTop: '1px solid rgba(245,239,230,0.15)', display: 'flex', flexDirection: isMobile ? 'column' : 'row', justifyContent: 'space-between', gap: isMobile ? 8 : 0, fontSize: 13, opacity: 0.55 }}>
-        <span>{c.legal}</span><span>{c.links}</span>
+        <span>{c.legal}</span><a href={lang === 'fr' ? '/confidentialite/' : '/confidentialite/#en'} style={{ color: 'inherit' }}>{c.privacy}</a>
       </div>
     </footer>
   );
